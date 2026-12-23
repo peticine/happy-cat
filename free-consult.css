@@ -31,11 +31,11 @@ a{color:inherit}
 .fl-hbtn{padding:10px 16px;min-height:44px;font-size:14px}
 .fl-long{display:none}
 
-/* hero: intro, media, form, points stack in that order on phones */
+/* hero: on phones the consult button sits under the headline, before the photo */
 .fl-hero{background:#121A2A;position:relative;overflow:hidden;padding-top:20px;padding-bottom:40px}
 .fl-hero-ring{position:absolute;right:-220px;top:-160px;width:560px;height:560px;border-radius:50%;border:2px solid rgba(247,239,236,.08)}
 .fl-hero-disc{position:absolute;left:-260px;bottom:-300px;width:560px;height:560px;border-radius:50%;background:#1B2740}
-.fl-hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "media" "form" "points";gap:20px}
+.fl-hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "form" "media" "points";gap:20px}
 .fl-intro{grid-area:intro;display:flex;flex-direction:column;gap:14px;color:#FFFFFF}
 .fl-badge{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:rgba(247,239,236,.1);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:500;color:#F7EFEC}
 .fl-badge b{color:#F2B531;letter-spacing:2px;font-weight:400}
